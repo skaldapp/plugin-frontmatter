@@ -3,7 +3,6 @@
 A [markdown-it](https://github.com/markdown-it/markdown-it) plugin to get markdown frontmatter.
 
 - Extracts frontmatter into markdown-it `env.frontmatter`.
-- Allows providing default frontmatter via markdown-it `env.frontmatter`.
 - Extracts markdown content without frontmatter into markdown-it `env.content`.
 
 ## Install
@@ -39,5 +38,4 @@ Things below **more** comment will not be included in the excerpt.
 
 console.log(env.frontmatter);
 console.log(env.content);
-console.log(env.excerpt);
 ```
