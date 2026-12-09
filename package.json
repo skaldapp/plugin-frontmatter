@@ -1,0 +1,44 @@
+{
+  "$schema": "https://www.schemastore.org/package",
+  "name": "@skaldapp/plugin-frontmatter",
+  "version": "0.0.0",
+  "description": "A markdown-it plugin to get markdown frontmatter",
+  "keywords": [
+    "markdown-it",
+    "plugin",
+    "frontmatter"
+  ],
+  "homepage": "https://npmjs.com/package/@skaldapp/plugin-frontmatter",
+  "bugs": {
+    "url": "https://github.com/skaldapp/plugin-frontmatter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skaldapp/plugin-frontmatter.git"
+  },
+  "license": "AGPL-3.0-only",
+  "author": "Jerry Bruwes <jbruwes@gmail.com>",
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint ."
+  },
+  "prettier": "@skaldapp/configs/prettierrc",
+  "dependencies": {
+    "comark": "^0.10.0"
+  },
+  "devDependencies": {
+    "@mdit-vue/types": "^4.0.0",
+    "@skaldapp/configs": "^1.7.23",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0"
+  }
+}
