@@ -33,11 +33,11 @@
   },
   "prettier": "@skaldapp/configs/prettierrc",
   "dependencies": {
-    "comark": "^0.10.1"
+    "comark": "^0.11.0"
   },
   "devDependencies": {
     "@mdit-vue/types": "^4.0.0",
-    "@skaldapp/configs": "^1.7.24",
+    "@skaldapp/configs": "^1.7.25",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0"
   }
